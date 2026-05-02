@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>教材四件套生成器</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f0f2f5;color:#1a1a2e;line-height:1.7}
+.hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);color:#fff;padding:60px 20px;text-align:center}
+.hero h1{font-size:36px;margin-bottom:8px;letter-spacing:2px}
+.hero p{color:#a0aec0;font-size:16px;max-width:600px;margin:0 auto}
+.badge{display:inline-block;background:#4a6cf7;color:#fff;font-size:12px;padding:3px 10px;border-radius:12px;margin-bottom:12px}
+.container{max-width:800px;margin:0 auto;padding:40px 20px}
+.module-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:30px 0}
+.module-card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,.08);text-align:center}
+.module-card .num{font-size:24px;font-weight:700;color:#4a6cf7}
+.module-card .label{font-size:13px;color:#666;margin-top:4px}
+.steps{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:30px 0}
+.step{background:#fff;border-radius:10px;padding:20px;flex:1;min-width:180px;box-shadow:0 1px 3px rgba(0,0,0,.08);text-align:center}
+.step .icon{font-size:28px;margin-bottom:8px}
+.step h3{font-size:15px;color:#1a1a2e;margin-bottom:4px}
+.step p{font-size:13px;color:#888}
+.howto{background:#fff;border-radius:10px;padding:24px;margin:30px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.howto h2{font-size:18px;margin-bottom:12px;color:#1a1a2e}
+.howto code{background:#f0f2f5;padding:2px 6px;border-radius:4px;font-size:13px}
+.footer{text-align:center;padding:20px;color:#888;font-size:13px}
+a{color:#4a6cf7;text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="hero">
+<div class="badge">v2.0 · 多任务并行</div>
+<h1>📚 教材四件套生成器</h1>
+<p>课后习题 → 标准化7模块拆解 → 三重校验 → 一次交付</p>
+</div>
+<div class="container">
+
+<h2 style="text-align:center">每道题 7 个模块</h2>
+<div class="module-grid">
+<div class="module-card"><div class="num">①</div><div class="label">原文（一字不差）</div></div>
+<div class="module-card"><div class="num">②</div><div class="label">题眼（一句话破题）</div></div>
+<div class="module-card"><div class="num">③</div><div class="label">公式/模型</div></div>
+<div class="module-card"><div class="num">④</div><div class="label">答案解析详细步骤</div></div>
+<div class="module-card"><div class="num">⑤</div><div class="label">思考与总结</div></div>
+<div class="module-card"><div class="num">⑥</div><div class="label">通解技巧</div></div>
+<div class="module-card"><div class="num">⑦</div><div class="label">易错原因</div></div>
+</div>
+
+<h2 style="text-align:center">三步工作流</h2>
+<div class="steps">
+<div class="step"><div class="icon">📋</div><h3>模板驱动</h3><p>按结构化模板逐项产出</p></div>
+<div class="step"><div class="icon">🛡️</div><h3>技能树兜底</h3><p>8层清单逐层打勾</p></div>
+<div class="step"><div class="icon">✅</div><h3>出厂校验</h3><p>全自动8关口扫描</p></div>
+</div>
+
+<div class="howto">
+<h2>⚡ 快速启动</h2>
+<p><code>pip install flask pymupdf requests</code></p>
+<p><code>python 教材四件套生成器_v2.py</code></p>
+<p>→ 浏览器打开 <code>http://localhost:9527</code></p>
+<p style="margin-top:12px">支持最多6组任务并行、一键取消、API Key全局复用。</p>
+</div>
+
+<div class="howto">
+<h2>🎯 核心理念</h2>
+<p>好的教育不是靠天赋好的老师，而是靠好的系统。把最会讲题的老师的思维方式——题眼判断、通解归类、易错预判——固化成代码和校验标准，让每道题都讲得规范、透彻、不跳步。</p>
+<p style="margin-top:8px">教育公平不是口号，是一行行代码写出来的。</p>
+</div>
+
+</div>
+<div class="footer">
+<a href="https://github.com/libaowei103-max/-">GitHub</a> · MIT License
+</div>
+</body>
+</html>
